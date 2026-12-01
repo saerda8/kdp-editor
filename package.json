@@ -1,0 +1,11 @@
+{
+  "name": "doc-workspace",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix apps/kdp-editor run dev",
+    "build": "npm --prefix apps/kdp-editor run build",
+    "test": "npm --prefix apps/kdp-editor run test",
+    "typecheck": "npm --prefix apps/kdp-editor run typecheck"
+  }
+}

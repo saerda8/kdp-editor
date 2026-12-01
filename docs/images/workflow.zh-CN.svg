@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <linearGradient id="bgGradW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4ead6" />
+      <stop offset="100%" stop-color="#e9dcc0" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fcf8ef" />
+      <stop offset="100%" stop-color="#f5ecd9" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="420" rx="14" fill="url(#bgGradW)" />
+  <rect x="12" y="12" width="1256" height="396" rx="10" fill="none" stroke="#b0884a" stroke-width="1.1" stroke-opacity="0.4" />
+
+  <g stroke="#b0884a" fill="none" stroke-opacity="0.11" stroke-width="1.5" stroke-linecap="round">
+    <path d="M 24,42 C 120,18 240,36 350,20" />
+    <path d="M 145,28 C 158,15 178,15 190,24 C 176,34 158,34 145,28 Z" fill="#b0884a" fill-opacity="0.05" />
+    <path d="M 930,398 C 1040,382 1150,400 1255,378" />
+    <path d="M 1085,390 C 1100,378 1118,378 1132,388 C 1118,396 1098,396 1085,390 Z" fill="#b0884a" fill-opacity="0.05" />
+  </g>
+
+  <text x="640" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="22" font-weight="bold" fill="#16233a" letter-spacing="1">从新建或导入书稿，到导出亚马逊 KDP 印刷级成书</text>
+  <line x1="500" y1="56" x2="780" y2="56" stroke="#b0884a" stroke-width="1" stroke-opacity="0.6" />
+
+  <g stroke="#b0884a" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="305" y1="226" x2="329" y2="226" />
+    <polyline points="322,219 330,226 322,233" />
+    <line x1="621" y1="226" x2="645" y2="226" />
+    <polyline points="638,219 646,226 638,233" />
+    <line x1="937" y1="226" x2="961" y2="226" />
+    <polyline points="954,219 962,226 954,233" />
+  </g>
+
+  <g transform="translate(26, 74)">
+    <rect width="276" height="314" rx="12" fill="url(#cardGrad)" stroke="#b0884a" stroke-width="1.3" />
+    <circle cx="42" cy="40" r="22" fill="#f4ead6" stroke="#b0884a" stroke-width="1.1" />
+    <g stroke="#16233a" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 33,28 H 45 L 51,34 V 50 H 33 Z" />
+      <path d="M 45,28 V 34 H 51" />
+      <line x1="42" y1="38" x2="42" y2="46" stroke="#b0884a" />
+      <line x1="38" y1="42" x2="46" y2="42" stroke="#b0884a" />
+    </g>
+    <text x="76" y="36" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="14" font-weight="bold" fill="#b0884a">第 1 步</text>
+    <text x="76" y="58" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="22" font-weight="bold" fill="#16233a">① 开始</text>
+    <line x1="20" y1="76" x2="256" y2="76" stroke="#b0884a" stroke-width="0.8" stroke-opacity="0.5" />
+
+    <g font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="16" fill="#4a4336">
+      <text x="20" y="108" font-weight="bold" fill="#22365a">• 新建空白书</text>
+      <text x="34" y="132">从零开始创建本地书稿</text>
+
+      <text x="20" y="166" font-weight="bold" fill="#22365a">• 导入已有文档</text>
+      <text x="34" y="191">Word（.docx / .doc）</text>
+      <text x="34" y="216">PDF · EPUB</text>
+      <text x="34" y="241">Markdown · TXT</text>
+
+      <rect x="20" y="258" width="236" height="36" rx="6" fill="#efe3ca" />
+      <text x="138" y="281" text-anchor="middle" font-size="15.5" fill="#16233a" font-weight="bold">自动识别并拆分章节</text>
+    </g>
+  </g>
+
+  <g transform="translate(342, 74)">
+    <rect width="276" height="314" rx="12" fill="url(#cardGrad)" stroke="#b0884a" stroke-width="1.3" />
+    <circle cx="42" cy="40" r="22" fill="#f4ead6" stroke="#b0884a" stroke-width="1.1" />
+    <g stroke="#16233a" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 32,50 C 37,39 44,31 53,27 C 51,36 46,43 38,46" />
+      <line x1="30" y1="52" x2="45" y2="37" stroke="#b0884a" />
+    </g>
+    <text x="76" y="36" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="14" font-weight="bold" fill="#b0884a">第 2 步</text>
+    <text x="76" y="58" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="22" font-weight="bold" fill="#16233a">② 写作</text>
+    <line x1="20" y1="76" x2="256" y2="76" stroke="#b0884a" stroke-width="0.8" stroke-opacity="0.5" />
+
+    <g font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="16" fill="#4a4336">
+      <text x="20" y="108" font-weight="bold" fill="#22365a">• 富文本编辑</text>
+      <text x="34" y="133">粘贴 Markdown 自动排版</text>
+
+      <text x="20" y="167" font-weight="bold" fill="#22365a">• 专业书稿模块</text>
+      <text x="34" y="192">场景分隔 / 诗歌</text>
+      <text x="34" y="217">便条 / 脚注</text>
+
+      <text x="20" y="244" font-weight="bold" fill="#22365a">• 故事看板</text>
+      <rect x="20" y="258" width="236" height="36" rx="6" fill="#efe3ca" />
+      <text x="138" y="281" text-anchor="middle" font-size="15.5" fill="#16233a" font-weight="bold">可视化梳理全书结构</text>
+    </g>
+  </g>
+
+  <g transform="translate(658, 74)">
+    <rect width="276" height="314" rx="12" fill="url(#cardGrad)" stroke="#b0884a" stroke-width="1.3" />
+    <circle cx="42" cy="40" r="22" fill="#f4ead6" stroke="#b0884a" stroke-width="1.1" />
+    <g stroke="#16233a" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 42,26 L 53,30 V 39 C 53,46 48,51 42,54 C 36,51 31,46 31,39 V 30 Z" />
+      <polyline points="37,40 41,44 48,36" stroke="#b0884a" stroke-width="2" />
+    </g>
+    <text x="76" y="36" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="14" font-weight="bold" fill="#b0884a">第 3 步</text>
+    <text x="76" y="58" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="22" font-weight="bold" fill="#16233a">③ 检查</text>
+    <line x1="20" y1="76" x2="256" y2="76" stroke="#b0884a" stroke-width="0.8" stroke-opacity="0.5" />
+
+    <g font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="16" fill="#4a4336">
+      <text x="20" y="108" font-weight="bold" fill="#22365a">• KDP 出版前检查</text>
+      <text x="34" y="135">缺少作者、书名或简介</text>
+      <text x="34" y="162">空章节与重复章节名</text>
+      <text x="34" y="189">外链与失效链接风险</text>
+      <text x="34" y="216">图片缺少替代文字</text>
+      <text x="34" y="242">一键跳转到问题位置</text>
+
+      <rect x="20" y="258" width="236" height="36" rx="6" fill="#efe3ca" />
+      <text x="138" y="281" text-anchor="middle" font-size="15.5" fill="#16233a" font-weight="bold">提前排除退稿隐患</text>
+    </g>
+  </g>
+
+  <g transform="translate(974, 74)">
+    <rect width="280" height="314" rx="12" fill="url(#cardGrad)" stroke="#16233a" stroke-width="1.5" />
+    <circle cx="42" cy="40" r="22" fill="#f4ead6" stroke="#b0884a" stroke-width="1.1" />
+    <g stroke="#16233a" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 30,33 Q 36,30 42,33 Q 48,30 54,33 V 49 Q 48,46 42,49 Q 36,46 30,49 Z" />
+      <line x1="42" y1="33" x2="42" y2="49" />
+      <line x1="42" y1="24" x2="42" y2="32" stroke="#b0884a" stroke-width="2" />
+      <polyline points="38,28 42,24 46,28" stroke="#b0884a" stroke-width="2" />
+    </g>
+    <text x="76" y="36" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="14" font-weight="bold" fill="#b0884a">第 4 步</text>
+    <text x="76" y="58" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="22" font-weight="bold" fill="#16233a">④ 导出</text>
+    <line x1="20" y1="76" x2="260" y2="76" stroke="#b0884a" stroke-width="0.8" stroke-opacity="0.5" />
+
+    <g font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif" font-size="15.5" fill="#4a4336">
+      <text x="18" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" fill="#22365a">• PDF / Word / EPUB / Markdown</text>
+      <text x="18" y="134">• 15 种页面尺寸（KDP 开本 +</text>
+      <text x="30" y="158">16:9、4:3、9:16、A4）</text>
+      <text x="18" y="186">• 六套版式 · 首字下沉</text>
+      <text x="30" y="210">页眉 / 页码自动生成</text>
+      <text x="18" y="236">• 印刷级内页直出</text>
+
+      <rect x="18" y="256" width="244" height="38" rx="6" fill="#16233a" />
+      <text x="140" y="280" text-anchor="middle" font-size="15.5" fill="#f4ead6" font-weight="bold">→ 上传亚马逊 KDP</text>
+    </g>
+  </g>
+</svg>

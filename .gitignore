@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+*.tsbuildinfo
+apps/kdp-editor/artifacts/
+tools/*.png
+tools/deepseek-smoke.txt
+.codex/
+/artifacts/
+.env
+.env.*
+*.local
+/tools/

@@ -1,0 +1,221 @@
+/* Export window: live page preview and in-app PDF page viewer */
+.export-book-dialog {
+  position: relative;
+}
+
+.export-dialog-body {
+  grid-template-columns: minmax(0, 1fr) 330px !important;
+}
+
+.export-page-preview {
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  padding: 22px 16px 18px !important;
+}
+
+.export-spread {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 236px;
+  padding: 10px 6px 4px;
+}
+
+.export-page-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+  background: #fffdf7;
+  box-shadow:
+    0 14px 26px rgba(60, 44, 20, 0.24),
+    0 2px 4px rgba(60, 44, 20, 0.14),
+    0 0 0 1px rgba(120, 92, 48, 0.12);
+  transition: width 220ms ease, height 220ms ease;
+}
+
+.export-page-frame iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 0;
+  pointer-events: none;
+  transform-origin: 0 0;
+  background: #fffdf7;
+}
+
+.export-preview-caption {
+  margin: 0;
+  color: var(--studio-muted);
+  font-size: 12.5px;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.export-preview-caption strong {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--studio-navy);
+  font-size: 14px;
+}
+
+.pdf-viewer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  border-radius: inherit;
+  background:
+    radial-gradient(800px 400px at 50% -10%, rgba(255, 255, 255, 0.55), transparent 70%),
+    linear-gradient(180deg, #e9dcc0, #dccaa6);
+  overflow: hidden;
+}
+
+.pdf-viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 22px;
+  border-bottom: 1px solid rgba(120, 92, 48, 0.2);
+  background: rgba(255, 253, 247, 0.92);
+}
+
+.pdf-viewer-bar strong {
+  display: block;
+  color: var(--studio-navy);
+  font-family: var(--studio-serif);
+  font-size: 18px;
+}
+
+.pdf-viewer-bar span {
+  color: var(--studio-muted);
+  font-size: 13px;
+}
+
+.pdf-viewer-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pdf-viewer-actions button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--studio-line-strong);
+  border-radius: 10px;
+  background: #fffdf8;
+  color: var(--studio-ink-soft);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pdf-viewer-actions button.primary {
+  border-color: var(--studio-navy);
+  background: var(--studio-navy);
+  color: #fdf8ec;
+}
+
+.pdf-viewer-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: center;
+  gap: 26px 22px;
+  flex: 1;
+  padding: 26px 22px 40px;
+  overflow-y: auto;
+}
+
+.pdf-viewer-page {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  margin: 0;
+}
+
+.pdf-viewer-page canvas {
+  display: block;
+  max-width: 100%;
+  height: auto !important;
+  background: #fff;
+  box-shadow: 0 16px 30px rgba(60, 44, 20, 0.26), 0 0 0 1px rgba(120, 92, 48, 0.12);
+}
+
+.pdf-viewer-page figcaption {
+  color: #6b5a3c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pdf-viewer .panel-status {
+  margin: 16px 22px 0;
+}
+
+@media (max-width: 900px) {
+  .export-dialog-body {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.export-book-dialog {
+  width: min(1120px, calc(100vw - 40px)) !important;
+}
+
+.export-dialog-body {
+  grid-template-columns: minmax(0, 1fr) 320px !important;
+}
+
+.export-page-preview {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.export-spread {
+  align-items: center;
+  width: 100%;
+  min-height: 372px;
+  padding: 4px 0;
+}
+
+.export-preview-caption {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.export-preview-tabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.7);
+  box-shadow: inset 0 0 0 1px rgba(120, 92, 48, 0.18);
+}
+
+.export-preview-tabs button {
+  min-height: 30px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #6b5a3c;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.export-preview-tabs button:hover {
+  background: rgba(255, 255, 255, 0.85);
+  color: #4a3412;
+}
+
+.export-preview-tabs button.active,
+.export-preview-tabs button.active:hover {
+  background: var(--studio-navy);
+  color: #fdf8ec;
+}

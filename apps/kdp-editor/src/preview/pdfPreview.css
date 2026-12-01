@@ -1,0 +1,53 @@
+@page {
+  size: var(--page-width) var(--page-height);
+  margin: var(--page-margin);
+}
+
+body {
+  margin: 0;
+  color: #111;
+  font-family: "Noto Serif", Georgia, serif;
+}
+
+.pdf-book {
+  max-width: var(--page-width);
+  margin: 0 auto;
+}
+
+.title-page,
+.pdf-chapter {
+  break-after: page;
+}
+
+.title-page {
+  display: grid;
+  min-height: calc(var(--page-height) - 2in);
+  place-content: center;
+  text-align: center;
+}
+
+.pdf-chapter h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.page-break {
+  break-after: page;
+}
+
+blockquote {
+  margin-left: 1.5rem;
+  border-left: 2px solid #aaa;
+  padding-left: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border: 1px solid #aaa;
+  padding: 4px;
+}
